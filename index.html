@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>大分の中小企業向け｜格安Web制作・簡易システム開発｜HARU STUDIO</title>
+  <meta name="description" content="大分県内の中小企業・個人事業主向けに、スマホ対応のホームページ制作と簡易システム（予約・問い合わせ）を低価格・短納期で提供。AIで文章・画像を支援し、高品質をスピード納品。" />
+  <style>
+    :root {
+      --bg: #0b1020;          /* 背景の濃紺 */
+      --card: #101830;        /* カード背景 */
+      --acc: #5eead4;         /* アクセント（ミント） */
+      --acc2:#60a5fa;         /* アクセント（青） */
+      --text:#e5e7eb;         /* 文字色 */
+      --muted:#9ca3af;        /* 補助文字色 */
+      --ring:#1f2a44;         /* 枠線 */
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif; line-height: 1.6; }
+    a { color: var(--acc); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 0; }
+    .brand { font-weight: 800; letter-spacing: 0.5px; display:flex; align-items:center; gap:10px; }
+    .badge { padding:4px 8px; background: linear-gradient(90deg, var(--acc), var(--acc2)); color:#0b1020; border-radius:999px; font-size:12px; font-weight:700; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:12px; background: linear-gradient(90deg, var(--acc), var(--acc2)); color:#0b1020; font-weight:800; border:0; box-shadow: 0 6px 18px rgba(96,165,250,.25); transition: transform .08s ease; }
+    .btn:hover { transform: translateY(-1px); text-decoration:none; }
+    .btn.outline { background: transparent; color: var(--text); border: 1px solid var(--ring); box-shadow:none; }
+    .grid { display:grid; gap:16px; }
+    .hero { padding: 48px 0 24px; display:grid; gap:24px; grid-template-columns: 1.2fr 1fr; align-items:center; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00)); border:1px solid var(--ring); border-radius:16px; padding:20px; }
+    .kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; }
+    .kpi { background: var(--card); border:1px solid var(--ring); border-radius:14px; padding:14px; text-align:center; }
+    .kpi b { font-size:22px; }
+    .section { padding: 32px 0; }
+    h1 { font-size: clamp(28px, 5vw, 44px); line-height:1.2; margin:0 0 10px; }
+    h2 { font-size: clamp(22px, 4vw, 30px); margin:0 0 12px; }
+    h3 { font-size: 18px; margin: 0 0 12px; }
+    p.muted { color: var(--muted); }
+    ul { margin: 8px 0 0 20px; padding:0; }
+    li { margin: 6px 0; }
+    .cols-3 { display:grid; grid-template-columns: repeat(3,1fr); gap:16px; }
+    .cols-2 { display:grid; grid-template-columns: repeat(2,1fr); gap:16px; }
+    .price { font-size: 28px; font-weight: 900; }
+    .footer { padding:24px 0 60px; color: var(--muted); font-size:14px; }
+
+    /* レスポンシブ */
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .kpis { grid-template-columns: 1fr; }
+      .cols-3 { grid-template-columns: 1fr; }
+      .cols-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- ナビ -->
+    <div class="nav">
+      <div class="brand">
+        <span class="badge">OITA</span>
+        <span>HARU STUDIO</span>
+      </div>
+      <div class="nav-cta">
+        <a class="btn outline" href="#contact">無料相談</a>
+      </div>
+    </div>
+
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div>
+        <h1>大分の中小企業向け<br/>格安Web制作 & 簡易システム開発</h1>
+        <p class="muted">スマホ対応 / 予約フォーム / お問い合わせ / 採用ページ。<br/>AIで文章・画像をサポートして、<b>低コスト・短納期</b>で納品します。</p>
+        <div class="grid" style="grid-template-columns: auto auto; gap:10px; margin-top:12px;">
+          <a class="btn" href="#plans">料金を見る</a>
+          <a class="btn outline" href="#works">制作サンプル</a>
+        </div>
+        <div class="kpis" style="margin-top:16px;">
+          <div class="kpi"><b>5万円〜</b><br/><span class="muted">初期費用（目安）</span></div>
+          <div class="kpi"><b>2〜3週間</b><br/><span class="muted">短納期プラン可</span></div>
+          <div class="kpi"><b>スマホ最適化</b><br/><span class="muted">全プラン標準</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>こんな方に</h3>
+        <ul>
+          <li>古いHPをリニューアルしたい</li>
+          <li>スマホで見づらいのを直したい</li>
+          <li>予約・問い合わせをオンライン化したい</li>
+          <li>採用・実績ページを整えたい</li>
+        </ul>
+        <p class="muted">※ 大分県内企業さま優先。オンラインでの打ち合わせもOK</p>
+      </div>
+    </section>
+
+    <!-- サービス -->
+    <section id="services" class="section">
+      <h2>サービス内容</h2>
+      <div class="cols-3">
+        <div class="card">
+          <h3>ホームページ制作</h3>
+          <p class="muted">会社概要、サービス紹介、アクセス、問い合わせなどベーシック構成。スマホ最適化。</p>
+          <ul>
+            <li>トップ＋下層3〜5P目安</li>
+            <li>問い合わせフォーム</li>
+            <li>基本SEO（タイトル/説明/構造）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>簡易システム（予約/募集）</h3>
+          <p class="muted">予約、イベント募集、簡易EC（外部連携含む）など、業務に合わせて小さく導入。</p>
+          <ul>
+            <li>予約カレンダー/自動返信</li>
+            <li>Googleフォーム連携可</li>
+            <li>外部決済サービス連携相談可</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>AI活用（裏メニュー）</h3>
+          <p class="muted">文章作成、画像生成、FAQボットなどを<b>制作の裏側</b>で活用。ご希望があれば導入提案も可能。</p>
+          <ul>
+            <li>原稿たたき台をAIで用意</li>
+            <li>画像の下絵生成でイメージ共有</li>
+            <li>簡易チャットボット導入相談</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 料金 -->
+    <section id="plans" class="section">
+      <h2>料金（目安）</h2>
+      <div class="cols-3">
+        <div class="card">
+          <h3>ライト</h3>
+          <div class="price">¥50,000〜</div>
+          <ul>
+            <li>1〜3ページ</li>
+            <li>問い合わせフォーム</li>
+            <li>納期：~2週間</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>スタンダード</h3>
+          <div class="price">¥80,000〜</div>
+          <ul>
+            <li>4〜6ページ</li>
+            <li>予約/採用ページ追加</li>
+            <li>納期：~3週間</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>プラス</h3>
+          <div class="price">¥120,000〜</div>
+          <ul>
+            <li>7ページ以上/機能追加</li>
+            <li>軽いシステム連携</li>
+            <li>納期：要相談</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted">※ 実費のかかる「公開環境（サーバ/ドメイン）」は別途。まずは無料公開/検証での提案も可能です。</p>
+    </section>
+
+    <!-- 制作サンプル（後で差し替え） -->
+    <section id="works" class="section">
+      <h2>制作サンプル</h2>
+      <div class="cols-2">
+        <div class="card">
+          <h3>（架空）大分市の居酒屋サイト</h3>
+          <p class="muted">メニュー/予約/アクセスを1ページに集約したランディング構成。</p>
+          <a href="#" aria-disabled="true">プレビュー（準備中）</a>
+        </div>
+        <div class="card">
+          <h3>（架空）工務店の実績紹介</h3>
+          <p class="muted">写真とお客様の声を重視した実績ギャラリー型。</p>
+          <a href="#" aria-disabled="true">プレビュー（準備中）</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- よくある質問 -->
+    <section class="section">
+      <h2>よくある質問</h2>
+      <div class="card">
+        <h3>公開に必要な費用は？無料でも始められますか？</h3>
+        <p class="muted">GitHub PagesやNetlifyなどの無料ホスティングで<strong>0円</strong>から公開できます。独自ドメインやレンタルサーバーは月数百円〜の実費が発生します（案件の進み具合に応じて後から導入でOK）。</p>
+        <h3>テキストや写真が用意できません…</h3>
+        <p class="muted">打ち合わせ内容をもとにAIでたたき台を作成・編集し、最短距離で仕上げます。写真がない場合はフリー素材・生成画像の活用も可能です。</p>
+        <h3>保守サポートはありますか？</h3>
+        <p class="muted">「月額5,000円〜」などの更新代行/軽微修正/簡易相談のプランをご用意可能です。まずはスポット対応からでもOK。</p>
+      </div>
+    </section>
+
+    <!-- お問い合わせ（Googleフォーム差し替え推奨） -->
+    <section id="contact" class="section">
+      <h2>無料相談</h2>
+      <div class="card">
+        <p class="muted">以下の簡易フォームからご連絡ください。実運用では<strong>Googleフォームの埋め込み</strong>に差し替えるのがおすすめです。</p>
+        <form onsubmit="event.preventDefault(); alert('送信デモ：本番ではGoogleフォーム等に差し替えてください');">
+          <div class="grid" style="grid-template-columns: 1fr 1fr; gap:12px;">
+            <div>
+              <label>お名前</label>
+              <input required type="text" placeholder="山田 太郎" style="width:100%; padding:10px; border-radius:10px; border:1px solid var(--ring); background:var(--card); color:var(--text);" />
+            </div>
+            <div>
+              <label>メール</label>
+              <input required type="email" placeholder="info@example.com" style="width:100%; padding:10px; border-radius:10px; border:1px solid var(--ring); background:var(--card); color:var(--text);" />
+            </div>
+          </div>
+          <div style="margin-top:10px;">
+            <label>ご相談内容</label>
+            <textarea required rows="4" placeholder="サイト新規/リニューアル、機能追加など" style="width:100%; padding:10px; border-radius:10px; border:1px solid var(--ring); background:var(--card); color:var(--text);"></textarea>
+          </div>
+          <div style="margin-top:12px;">
+            <button class="btn" type="submit">この内容で送信</button>
+            <span class="muted" style="margin-left:8px;">※ デモ用。実運用はGoogleフォームURLに誘導/埋め込みを推奨</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> HARU STUDIO — Oita, Japan</div>
+      <div>制作：katou haru（ITエンジニア／大分出身）</div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
